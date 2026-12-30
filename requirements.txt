@@ -1,0 +1,11 @@
+streamlit==1.69.0
+rapidfuzz==4.0.1
+numpy==2.3.5
+scikit-learn==1.8.0
+scipy==1.17.0
+pandas==2.2.3
+openpyxl==3.1.5
+defusedxml==0.7.1
+httpx==0.28.1
+tzdata==2026.6
+SQLAlchemy==2.1.10

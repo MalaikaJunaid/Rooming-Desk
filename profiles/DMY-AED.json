@@ -1,0 +1,52 @@
+{
+  "policy": {
+    "currency": "AED",
+    "threshold": 95,
+    "approval": "individual"
+  },
+  "shared": false,
+  "one_room": false,
+  "codes": {
+    "DLX": "Deluxe",
+    "STE": "Suite",
+    "STD": "Standard"
+  },
+  "columns": [
+    {
+      "date": "DMY",
+      "keys": [
+        "guest_name",
+        "shared_ref",
+        "local_ref",
+        "arrival",
+        "departure",
+        "nights",
+        "room_type",
+        "rooms",
+        "hotel",
+        "room_number",
+        "total",
+        "extras",
+        "currency"
+      ]
+    },
+    {
+      "date": "DMY",
+      "keys": [
+        "guest_name",
+        "shared_ref",
+        "local_ref",
+        "arrival",
+        "departure",
+        "nights",
+        "room_type",
+        "rooms",
+        "hotel",
+        "room_number",
+        "total",
+        "extras",
+        "currency"
+      ]
+    }
+  ]
+}

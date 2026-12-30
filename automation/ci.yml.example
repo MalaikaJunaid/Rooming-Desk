@@ -1,0 +1,25 @@
+name: Check Rooming Desk
+on: [push, pull_request]
+permissions:
+  contents: read
+jobs:
+  checks:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+          cache: pip
+      - run: python -m pip install -r requirements-dev.txt
+      - run: python -m pip check
+      - run: python -m ruff check .
+      - run: python -m ruff format --check .
+      - run: python -m pytest -q
+        env:
+          PUBLIC_DEMO: 'true'
+      - run: python -m scripts.evaluate --help
+      - run: python -m pip install playwright && python -m playwright install --with-deps chromium
+      - run: python -m scripts.build_pages && python -m scripts.check_pages
+      - run: python -m scripts.browser_suite
+      - run: docker build -t rooming-desk:ci .

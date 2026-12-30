@@ -1,0 +1,14 @@
+[theme]
+primaryColor="#185844"
+backgroundColor="#F2EBDD"
+secondaryBackgroundColor="#FDFBF6"
+textColor="#102F27"
+base="light"
+[browser]
+gatherUsageStats=false
+[server]
+maxUploadSize=2
+headless=true
+[client]
+showErrorDetails="none"
+toolbarMode="minimal"

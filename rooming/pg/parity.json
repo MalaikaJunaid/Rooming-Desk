@@ -1,0 +1,15 @@
+{
+  "batches": 100,
+  "score_cells": 25600,
+  "tp_fp_fn": [
+    1126,
+    9,
+    74
+  ],
+  "split": "2d0b6e303a169b6ad1af3b586756bebede9eb7bfe2c7b58debb1194e69104cb6",
+  "p50_p95_ms": [
+    8.28846599999622,
+    11.542319249998911
+  ],
+  "parity": true
+}

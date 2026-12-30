@@ -1,0 +1,52 @@
+{
+  "policy": {
+    "currency": "USD",
+    "threshold": 92,
+    "approval": "batch"
+  },
+  "shared": false,
+  "one_room": false,
+  "codes": {
+    "DEL": "Deluxe",
+    "STE": "Suite",
+    "STD": "Standard"
+  },
+  "columns": [
+    {
+      "date": "MDY",
+      "keys": [
+        "guest_name",
+        "shared_ref",
+        "local_ref",
+        "arrival",
+        "departure",
+        "nights",
+        "room_type",
+        "rooms",
+        "hotel",
+        "room_number",
+        "total",
+        "extras",
+        "currency"
+      ]
+    },
+    {
+      "date": "MDY",
+      "keys": [
+        "guest_name",
+        "shared_ref",
+        "local_ref",
+        "arrival",
+        "departure",
+        "nights",
+        "room_type",
+        "rooms",
+        "hotel",
+        "room_number",
+        "total",
+        "extras",
+        "currency"
+      ]
+    }
+  ]
+}

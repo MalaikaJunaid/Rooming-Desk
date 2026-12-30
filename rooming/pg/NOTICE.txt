@@ -1,0 +1,1 @@
+Research only. Derived from ANETAC by Hadj Ameur, Meziane and Guessoum (2019). Source https://huggingface.co/datasets/moha/ANETAC · CC BY-NC 4.0 per dataset card https://creativecommons.org/licenses/by-nc/4.0/ · filtered and transformed. No approval for guest decisions.
